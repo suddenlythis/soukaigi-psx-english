@@ -1,0 +1,21 @@
+Soukaigi (PlayStation) - English translation v1.0 - SHA-1 checksums
+
+The release download
+ae472049f11aea9d4faf1e2f785c0542fd5e489e  Soukaigi-EN-v1.0.zip
+
+Files inside the zip
+85cb3f80d3071fdf81540df56b2311c56c0c569b  Soukaigi-EN-v1.0-Disc1.xdelta
+e527f68aab850be90d8228375244eb10d4dd9201  Soukaigi (English) (Disc 1).cue
+0d649849e8ad3d5ccc7970ee74d294e5e955addb  Soukaigi-EN-v1.0-Disc2.xdelta
+cd476b43a5b6bb4a733aa8f67f460137d6a0683a  Soukaigi (English) (Disc 2).cue
+b934d0526f7975be132d01ae7526e436fac5ff1e  Soukaigi-EN-v1.0-Disc3.xdelta
+cf783f526c85a1ca1823571c27a8fb000d020b43  Soukaigi (English) (Disc 3).cue
+82403736f4d3922c3f3f78958d4a9ac8f359bc8f  Soukaigi (English).m3u
+
+Your disc images
+a91e843af29e08ed19ecfce26efd6c86f2c22e4e  disc 1 before patching  (679,408,128 bytes)
+78d3ecc02f94ac3f4963b843119ef968b4212fbc  disc 1 after patching with Soukaigi-EN-v1.0-Disc1.xdelta  (679,408,128 bytes)
+6d9a404eeaf29ca7fa034c39b8d214c19374c64b  disc 2 before patching  (666,627,360 bytes)
+02154fd2a9498ff1da59ac897128300b4e3b7ef0  disc 2 after patching with Soukaigi-EN-v1.0-Disc2.xdelta  (666,627,360 bytes)
+a0bc724808cab5a404f4fee4356f43aa42b9ce52  disc 3 before patching  (653,684,304 bytes)
+71e76f74e27082cf83d8d864dc5213278971d3d2  disc 3 after patching with Soukaigi-EN-v1.0-Disc3.xdelta  (653,684,304 bytes)
